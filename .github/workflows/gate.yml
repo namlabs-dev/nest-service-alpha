@@ -1,0 +1,13 @@
+name: PR Gate
+
+on:
+  pull_request:
+    branches: [develop, master]
+
+jobs:
+  gate:
+    uses: vfa-namth/vfa-governance-core/.github/workflows/gate.reusable.yml@main
+    with:
+      policy-file: vfa-policy.yml
+      adapter-file: vfa-adapter.yml
+    secrets: inherit
