@@ -6,7 +6,7 @@ on:
 
 jobs:
   gate:
-    uses: vfa-namth/vfa-governance-core/.github/workflows/gate.reusable.yml@main
+    uses: namlabs-dev/vfa-policy-core/.github/workflows/gate.reusable.yml@develop
     with:
       policy-file: vfa-policy.yml
       adapter-file: vfa-adapter.yml
